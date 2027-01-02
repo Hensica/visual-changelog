@@ -1,0 +1,10 @@
+{
+  "project": "bachatabot",
+  "cycle": "25",
+  "phase": "after",
+  "commit": "bb107431e0158f43f91cd51407f0f5fc630e8a9b",
+  "shot_on": "2026-12-17",
+  "run": "https://github.com/Hensica/BachataBot/actions/runs/49953855822",
+  "renders": 82,
+  "rows": 82
+}
